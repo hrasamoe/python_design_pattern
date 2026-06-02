@@ -1,5 +1,5 @@
 from ex0 import CreatureFactory, Creature
-from creatures import Sproutling, Bloomelle, Morphagon, Shiftilng
+from .creatures import Sproutling, Bloomelle, Morphagon, Shiftilng
 
 
 class HealingCreatureFactory(CreatureFactory):

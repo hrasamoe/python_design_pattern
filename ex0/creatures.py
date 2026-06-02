@@ -2,16 +2,16 @@ from abc import ABC, abstractmethod
 
 
 class Creature(ABC):
-    def __init__(self, name: str, element_type: str) -> None:
-        self.name: str = name
-        self.element_type: str = element_type
+    def __init__(self, name: str, type: str) -> None:
+        self.name = name
+        self.type = type
 
     @abstractmethod
     def attack(self) -> str:
         pass
 
     def describe(self) -> str:
-        return f"{self.name} is a {self.element_type} type Creature"
+        return f"{self.name} is a {self.type} type Creature"
 
 
 class Flameling(Creature):

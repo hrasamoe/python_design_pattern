@@ -1,5 +1,12 @@
 from abc import ABC, abstractmethod
-from creatures import Creature, Flameling, Pyrodon, Aquabub, Torragon
+
+from .creatures import (
+    Creature,
+    Flameling,
+    Pyrodon,
+    Aquabub,
+    Torragon,
+)
 
 
 class CreatureFactory(ABC):

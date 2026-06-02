@@ -22,7 +22,7 @@ class NormalStrategy(BattleStrategy):
         return True
 
     def act(self, creature: Creature) -> None:
-        print(creature.attack)
+        print(creature.attack())
 
 
 class AggressiveStrategy(BattleStrategy):
@@ -33,7 +33,7 @@ class AggressiveStrategy(BattleStrategy):
         if not self.is_valid(creature):
             raise InvalidStrategyException(
                 f"Invalid Creature '{creature.name}'"
-                "for this aggressive strategy"
+                " for this aggressive strategy"
             )
         if isinstance(creature, TransformCapability):
             print(creature.transform())
@@ -49,7 +49,7 @@ class DefensiveStrategy(BattleStrategy):
         if not self.is_valid(creature):
             raise InvalidStrategyException(
                 f"Invalid Creature '{creature.name}'"
-                "for this defensive strategy"
+                " for this defensive strategy"
             )
         if isinstance(creature, HealCapability):
             print(creature.attack())
